@@ -8,7 +8,7 @@
 
 ### Tartalom: ###
 
-#### Adatmodell ####
-#### Model ####
-#### View ####
+#### [Adatmodell](https://github.com/IllDav/Cov_Tracker/wiki/Adatmodell) ####
+#### [Modell](https://github.com/IllDav/Cov_Tracker/wiki/Modell) ####
+#### [Nézet](https://github.com/IllDav/Cov_Tracker/wiki/Nezet) ####
 
