@@ -2,5 +2,13 @@
 
 ## Csapatunk tagjai: ##
 
-### Illés Dániel ###
-### Illés Dániel ###
+#### Illés Dániel ####
+#### Rohár Richárd ####
+#### Tóth Péter Gergő ####
+
+### Tartalom: ###
+
+#### Adatmodell ####
+#### Model ####
+#### View ####
+
