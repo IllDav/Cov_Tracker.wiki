@@ -1,10 +1,14 @@
 | Láthatóság | Típus | Név | Leírás |
 | ------------- | ------------- | ------------- | ------------- |
-| private | Integer | idhirek | A hírek tábla egyedi azonosítója. |
-| public | String | Cím | A hír címe. Weboldal egyik főelem. |
-| private | String | URL | A hír forrása, ez alapján irányítjuk a felhasználót. |
-| public | Date | Datum | Az oldalunkra kerülés időpontja. |
-| private | Date | UpdatedOn | Frissítés időpontja. |
-| private | String | UpdatedBy | Frissítés kezdeményezője. |
+| private | Date | Datum | A hírek tábla egyedi azonosítója., Aznapi adatok. |
+| public | Integer | Total cases | Eddigi összes esetszám. |
+| private | Integer | New Cases | A napi fertőzött szám. |
+| public | Date | New Cases_smoothed |  |
+| private | Integer | Total deaths | Eddigi összes elhunytak száma. |
+| private | Integer | Total deaths | Eddigi összes elhunytak száma. |
+| private | Integer | Total deaths | Eddigi összes elhunytak száma. || private | Integer | Total deaths | Eddigi összes elhunytak száma. |
+
+
+| private | Integer | UpdatedBy | Frissítés kezdeményezője. |
 | private | Date | CreatedOn | A hír létrehozásának időpontja. |
 | private | String | CreatedBy | A hír létrehozója. |
