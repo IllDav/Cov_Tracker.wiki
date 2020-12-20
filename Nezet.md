@@ -1,7 +1,7 @@
 # Főoldal #
 
-![INDEX](https://imgur.com/a/iOyn6jm)
+![INDEX](https://i.imgur.com/ApCIszo.png)
 
 # Hírek #
 
-![HÍREK](https://imgur.com/a/hgc0PGR)
+![HÍREK](https://i.imgur.com/ueKLBIH.png)
