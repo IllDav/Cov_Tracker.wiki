@@ -1,6 +1,6 @@
 | Láthatóság | Típus | Név | Leírás |
 | ------------- | ------------- | ------------- | ------------- |
-| private | Integer | idhirek | A hírek tábla egyedi azonosítója. |
+| public | Integer | idhirek | A hírek tábla egyedi azonosítója. |
 | public | String | Cím | A hír címe. Weboldal egyik főelem. |
 | public | String | URL | A hír forrása, ez alapján irányítjuk a felhasználót. |
 | public | Date | Datum | Az oldalunkra kerülés időpontja. |
