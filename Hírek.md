@@ -4,7 +4,7 @@
 | public | String | Cím | A hír címe. Weboldal egyik főelem. |
 | public | String | URL | A hír forrása, ez alapján irányítjuk a felhasználót. |
 | public | Date | Datum | Az oldalunkra kerülés időpontja. |
-| private | Date | UpdatedOn | Frissítés időpontja. |
-| private | String | UpdatedBy | Frissítés kezdeményezője. |
-| private | Date | CreatedOn | A hír létrehozásának időpontja. |
-| private | String | CreatedBy | A hír létrehozója. |
+| public | Date | UpdatedOn | Frissítés időpontja. |
+| public | String | UpdatedBy | Frissítés kezdeményezője. |
+| public | Date | CreatedOn | A hír létrehozásának időpontja. |
+| public | String | CreatedBy | A hír létrehozója. |
