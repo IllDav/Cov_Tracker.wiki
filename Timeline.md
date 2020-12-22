@@ -14,6 +14,4 @@
 | public | Integer | New_deaths_per_million | Napi elhalálozási szám 1 millió lakosra tekintve. |
 | public | Integer | New_deaths_smoothed_per_million |  |
 | public | Integer | reproduction_rate | Reprodukciós érték az adott napon. |
-| private | Integer | UpdatedBy | Frissítés kezdeményezője. |
-| private | Date | CreatedOn | A hír létrehozásának időpontja. |
-| private | String | CreatedBy | A hír létrehozója. |
+
