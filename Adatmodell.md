@@ -1,2 +1,2 @@
 # Adatmodell #
-![DB](https://i.imgur.com/1bLDTxp.png)
+![DB](https://i.imgur.com/gXOqQI7.png)
